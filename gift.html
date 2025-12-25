@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>En esta navidad...</title>
+    <style>
+        body {
+            background-image: url(Diseño\ sin\ título\ \(1\).png); /* CAMBIA AQUÍ TU IMAGEN */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: 'Georgia', serif;
+            color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: -1;
+        }
+
+        /* PANTALLA INICIAL */
+        .intro {
+            position: fixed;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(0,0,0,0.75);
+            text-align: center;
+            z-index: 10;
+            transition: opacity 1s ease;
+        }
+
+        .intro h1 {
+            color: #ffb6c1;
+            margin-bottom: 20px;
+        }
+
+        .open-btn {
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 30px;
+            background: #ffb6c1;
+            color: #1c1c1c;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-family: 'Georgia', serif;
+        }
+
+        .open-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255,182,193,0.8);
+        }
+
+        /* CARTA */
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            background: rgba(165, 207, 180, 0.65);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(203, 246, 207, 0.7);
+            display: none;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.4em;
+            margin-bottom: 10px;
+            color: #ffb6c1;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: #ffb6c1;
+            font-weight: bold;
+        }
+
+        .signature {
+            margin-top: 40px;
+            text-align: right;
+            font-size: 1.1em;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #0c0c0c;
+        }
+
+          /* BOTÓN ENLACE */
+        .link-btn {
+              display: block;
+    margin: 35px auto 0;
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: 2px solid #ffb6c1;
+    background: transparent;
+    color: #ffb6c1;
+    text-decoration: none;
+    text-align: center;
+    font-size: 1.05em;
+    letter-spacing: 0.5px;
+    transition: 
+        background 0.4s ease,
+        color 0.4s ease,
+        box-shadow 0.4s ease,
+        transform 0.4s ease;
+    position: relative;
+    overflow: hidden;
+        }
+
+        /* EFECTO AL PASAR EL MOUSE */
+.link-btn:hover {
+    background: #ffb6c1;
+    color: #1c1c1c;
+    transform: scale(1.08);
+    box-shadow:
+        0 0 10px rgba(255,182,193,0.6),
+        0 0 25px rgba(255,182,193,0.8),
+        0 0 45px rgba(255,182,193,0.6);
+}
+    </style>
+</head>
+<body>
+
+<!-- INTRO -->
+<div class="intro" id="intro">
+    <h1>Para ti, con todo mi amor en esta navidad🎄</h1>
+    <button class="open-btn" onclick="openLetter()">Abreme amor!! 💌</button>
+</div>
+
+<!-- CARTA -->
+<div class="container" id="letter">
+    <h2>Feliz Navidad, Mi Niña</h2>
+    <div class="subtitle">Incluso en la distancia, mi corazón nunca va a dejar de ser tuyo</div>
+
+    <p>
+        Hoy es Navidad, y aunque no pueda tenerte frente a mí, quiero que sepas que
+        estás presente en cada pensamiento, en cada deseo y en cada latido de mi corazón.
+        Sé que a veces es difícil... pero créeme que aunque estés lejos, la distancia solo es una prueba
+        más de lo mucho que te amo.
+    </p>
+
+    <p>
+        A tu lado he aprendido que el amor no depende del lugar ni del tiempo,
+        sino de la <span class="highlight">decisión diaria de elegirnos</span>.
+        Te elijo como la mujer que amo, incluso en los días difíciles, incluso cuando
+        lo único que puedo hacer es pensarte y esperar un mensaje o llamada tuya.
+    </p>
+
+    <p>
+        Gracias por estar a mi lado, por ser mi refugio, por ser calma y también por ser esa niña que
+        me hace reír con cada cosa que dice o hace.
+        Gracias Karla por permitirme ser tuyo y no rendirte conmigo o con nosotros.
+        De mi parte prometo seguir construyendo este amor con hechos, con respeto y con sueños compartidos.
+    </p>
+
+    <p>
+        Esta Navidad el tiempo no me permitió darte tu regalo en estas fechas, sin embargo
+        te regalo algo más honesto: <span class="highlight">mi compromiso, mi amor y mi futuro contigo</span>.
+        Aunque sea nuestra primera Navidad y no estemos juntos físicamente,
+        debes saber que ya habrá tiempo para nosotros,
+        el momento en el que pueda amarte totalmente.
+    </p>
+
+    <div class="signature">
+        Con todo mi amor,<br>
+        <span class="highlight">Adrian</span>
+    </div>
+
+        <!-- ENLACE A OTRA PÁGINA -->
+    <a class="link-btn" href="http://127.0.0.1:5500/playlist.html">
+        Solo dale click, confia.. 💖
+    </a>
+
+    <div class="footer">
+        🎄 Para ti, hoy y siempre.
+    </div>
+</div>
+
+<script>
+    function openLetter() {
+        document.getElementById("intro").style.opacity = "0";
+        setTimeout(() => {
+            document.getElementById("intro").style.display = "none";
+            document.getElementById("letter").style.display = "block";
+        }, 1000);
+    }
+</script>
+
+</body>
+</html>
