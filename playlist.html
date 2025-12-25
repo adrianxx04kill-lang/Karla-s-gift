@@ -2,124 +2,44 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>NUestra Playlist</title>
-    <style>
-        body {
-            margin: 0;
-            background-image: url(fondo-garabato-abstracto-plano_23-2149336498.avif);
-            min-height: 100vh;
-           
-            font-family: 'Georgia', serif;
-            color: #f5f5f5;
-            display: flex;
-            align-items: center;
-            justify-content: center;CVB  N    C 
-             MN 
-        }
+    <title>Nuestra Playlist</title>
 
-        .container {
-            max-width: 780px;
-            width: 92%;
-            background: rgba(0, 0, 0, 0.65);
-            padding: 40px;
-            border-radius: 22px;
-            box-shadow: 0 0 35px rgba(0,0,0,0.7);
-        }
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="css/style.css">
 
-        h1 {
-            text-align: center;
-            color: #ffb6c1;
-            margin-bottom: 10px;
-            font-size: 2.4em;
-        }
-
-        .subtitle {
-            text-align: center;
-            font-style: italic;
-            margin-bottom: 35px;
-            color: #ddd;
-        }
-
-        .song-card {
-            margin-bottom: 28px;
-            padding: 22px;
-            border-radius: 18px;
-            background: rgba(255, 182, 193, 0.08);
-            transition: transform 0.3s ease, background 0.3s ease;
-        }
-
-        .song-card:hover {
-            transform: scale(1.02);
-            background: rgba(255, 182, 193, 0.18);
-        }
-
-        .song-title {
-            font-size: 1.15em;
-            font-weight: bold;
-        }
-
-        .song-artist {
-            font-size: 0.9em;
-            color: #ccc;
-            margin-bottom: 10px;
-        }
-
-        .comment {
-            font-size: 0.95em;
-            font-style: italic;
-            color: #ffdde5;
-            margin: 12px 0 15px;
-            padding-left: 10px;
-            border-left: 3px solid #ffb6c1;
-        }
-
-        iframe {
-            border-radius: 12px;
-        }
-
-        .footer {
-            margin-top: 35px;
-            text-align: center;
-            font-size: 0.95em;
-            color: #aaa;
-        }
-
-        .heart {
-            color: #ff6b81;
-        }
-
-        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
-
-.title {
-    font-family: 'Great Vibes', cursive;
-    font-size: 3em;
-    color: #ffb6c1;
-    text-align: center;
-}
-    </style>
+    <!-- FUENTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 </head>
-<body>
+
+<body style="
+    background-image: url(img/1920x1080-red-city-silhouette-rg5d0l38uh88abul.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+">
 
 <div class="container">
-    <h1>🎄 Las Canciones que escuchariamos a medianoche</h1>
+    <h1 class="title">🎄 Las canciones que escucharíamos a medianoche</h1>
+
     <div class="subtitle">
         Cada canción tiene un pedacito de lo que siento por ti
     </div>
 
     <!-- CANCIÓN 1 -->
     <div class="song-card">
-        <div class="song-title">Seeter Weather</div>
+        <div class="song-title">Sweater Weather</div>
         <div class="song-artist">The Neighbourhood</div>
         <div class="comment">
-           "let me hold
-            Both your hands in the holes of my sweater"
-            Esta cancion me recuerda que aunque haga frio tu seras mi abrigo
-
+            “Let me hold both your hands in the holes of my sweater”  
+            <br>
+            Esta canción me recuerda que aunque haga frío,
+            tú siempre serás mi abrigo.
         </div>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" 
-        src="https://open.spotify.com/embed/track/2QjOHCTQ1Jl3zawyYOpxh6?utm_source=generator" 
-        width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write;
-         encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe
+            src="https://open.spotify.com/embed/track/2QjOHCTQ1Jl3zawyYOpxh6"
+            width="100%" height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
     </div>
 
     <!-- CANCIÓN 2 -->
@@ -127,12 +47,13 @@
         <div class="song-title">Sol y Luna</div>
         <div class="song-artist">Duki</div>
         <div class="comment">
-             La mayoria de mis sueños son asi contigo
+            La mayoría de mis sueños se ven así cuando estás conmigo.
         </div>
-       <iframe data-testid="embed-iframe" style="border-radius:12px" 
-       src="https://open.spotify.com/embed/track/1WMMrUKNFsnEG2csDURxhb?utm_source=generator"
-        width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; 
-       clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe
+            src="https://open.spotify.com/embed/track/1WMMrUKNFsnEG2csDURxhb"
+            width="100%" height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
     </div>
 
     <!-- CANCIÓN 3 -->
@@ -140,43 +61,45 @@
         <div class="song-title">Ruinas</div>
         <div class="song-artist">C.R.O</div>
         <div class="comment">
-            "Que si gasto, que si invierto
-Por ahora, me interesan las texturas de sus piernas"
+            “Por ahora me interesan las texturas de sus piernas”
         </div>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" 
-        src="https://open.spotify.com/embed/track/7EHbMSlvqcV1DhLTOtfNfx?utm_source=generator" 
-        width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; 
-        clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe
+            src="https://open.spotify.com/embed/track/7EHbMSlvqcV1DhLTOtfNfx"
+            width="100%" height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
     </div>
 
     <!-- CANCIÓN 4 -->
     <div class="song-card">
-        <div class="song-title">Die for you</div>
+        <div class="song-title">Die For You</div>
         <div class="song-artist">The Weeknd</div>
         <div class="comment">
-            Tu sabes que muero por ti niña....
+            Tú sabes que muero por ti, niña…
         </div>
-        <iframe data-testid="embed-iframe" style="border-radius:12px"
-         src="https://open.spotify.com/embed/track/2Ch7LmS7r2Gy2kc64wv3Bz?utm_source=generator"
-          width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; 
-        clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe
+            src="https://open.spotify.com/embed/track/2Ch7LmS7r2Gy2kc64wv3Bz"
+            width="100%" height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
     </div>
 
     <!-- CANCIÓN 5 -->
     <div class="song-card">
-        <div class="song-title">Like you do</div>
-        <div class="song-artist">joji</div>
+        <div class="song-title">Like You Do</div>
+        <div class="song-artist">Joji</div>
         <div class="comment">
-            No hay nadie como tu
+            No hay nadie como tú.
         </div>
-        <iframe data-testid="embed-iframe" style="border-radius:12px" 
-        src="https://open.spotify.com/embed/track/4vgU9MGJwhgBEtlO8mMN49?utm_source=generator"
-         width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; 
-        clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe
+            src="https://open.spotify.com/embed/track/4vgU9MGJwhgBEtlO8mMN49"
+            width="100%" height="352" loading="lazy"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
     </div>
 
     <div class="footer">
-        Hecha con <span class="heart">❤</span> de adrian para karla, esta Navidad.
+        Hecha con <span class="heart">❤</span> de Adrian para Karla, esta Navidad.
     </div>
 </div>
 
